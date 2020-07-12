@@ -23,7 +23,7 @@ The number on the waypoint indicates the sequence of the waypoints that the robo
 You can load waypoints from a text file using the `Load goals` button. The text file should have one or more lines and each line is one
 waypoint with latitude and longitude, which is separated by a comma. For example, `34.23453543, -83.21234343` is a waypoint whose
 latitude is `34.23453543` and longitude is `-83.21234343`.
-![waypoints](https://github.com/asilan/mars/blob/master/doc/images/add_waypoints.png)
+![waypoints](add_waypoints.png)
 
 ### Modify waypoints
 You can delete waypoints, change the order of the waypoints and move the waypoints on the map.
